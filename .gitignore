@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Session files (SENSITIVE - contains login tokens)
+*.txt
+session*.txt
+session.txt
+
+# Stats
+stats.json
+
+# Build output
+client/dist/
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+
+# Temp files
+temp_qr_*.png
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
